@@ -40,42 +40,42 @@ export const SPOTLIGHT_ITEMS: SpotlightItem[] = [
     title: 'Tâches',
     description:
       'Organise ce qui doit réellement être fait : priorités, échéances, heure planifiée, sous-tâches — sans jamais ressembler à un tableur.',
-    color: 'var(--kt-brand)',
+    color: 'var(--accent)',
   },
   {
     icon: Target,
     title: 'Objectifs',
     description:
       'Transforme tes grandes ambitions en actions concrètes : chaque tâche se rattache à un objectif et sa progression est calculée sur tes vraies avancées.',
-    color: 'var(--kt-warm)',
+    color: 'var(--accent)',
   },
   {
     icon: Repeat2,
     title: 'Habitudes',
     description:
-      'Construis des routines qui évoluent avec ta journée. Kininaru encourage et célèbre — il ne culpabilise jamais.',
-    color: 'var(--kt-sage)',
+      'Construis des routines qui évoluent avec ta journée. Kininaru encourage et célèbrent — il ne culpabilise jamais.',
+    color: 'var(--accent)',
   },
   {
     icon: Timer,
     title: 'Focus',
     description:
       'Entre dans une session de concentration directement depuis une tâche : la durée se pré-remplit, tu commences sans friction.',
-    color: 'var(--kt-cool)',
+    color: 'var(--accent)',
   },
   {
     icon: BookOpen,
     title: 'Journal',
     description:
       'Écris, réfléchis et conserve tes moments importants. Le coach relit ce que tu choisis de partager et en tire des pistes concrètes.',
-    color: 'var(--kt-complement)',
+    color: 'var(--accent)',
   },
   {
     icon: Sparkles,
     title: 'IA Coach',
     description:
       'Il comprend ta journée et te recommande la suite : prochaine action, découpage d’objectifs, brief du matin, bilan du soir.',
-    color: 'var(--kt-chart-5)',
+    color: 'var(--accent)',
   },
 ]
 

@@ -475,13 +475,13 @@ export function Landing() {
             className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm text-muted-foreground mb-12"
           >
             <span className="flex items-center gap-2">
-              <TrendingUp className="w-4 h-4 text-kin-sage" /> +38 % de tâches terminées en moyenne
+              <TrendingUp className="w-4 h-4 text-success" /> +38 % de tâches terminées en moyenne
             </span>
             <span className="flex items-center gap-2">
-              <Check className="w-4 h-4 text-kin-sage" /> Gratuit pour commencer
+              <Check className="w-4 h-4 text-success" /> Gratuit pour commencer
             </span>
             <span className="flex items-center gap-2">
-              <ShieldCheck className="w-4 h-4 text-kin-sage" /> Vos données restent privées
+              <ShieldCheck className="w-4 h-4 text-success" /> Vos données restent privées
             </span>
           </motion.div>
 
@@ -493,13 +493,13 @@ export function Landing() {
           >
             <div className="flex flex-wrap items-center justify-center gap-y-2.5">
               {[
-                { icon: CheckSquare, label: 'Tâches', color: 'text-brand' },
-                { icon: Target, label: 'Objectifs', color: 'text-warm' },
-                { icon: Repeat2, label: 'Habitudes', color: 'text-kin-sage' },
-                { icon: Timer, label: 'Focus', color: 'text-cool' },
-                { icon: BookOpen, label: 'Réflexion', color: 'text-complement' },
+                { icon: CheckSquare, label: 'Tâches', color: 'text-accent' },
+                { icon: Target, label: 'Objectifs', color: 'text-accent' },
+                { icon: Repeat2, label: 'Habitudes', color: 'text-success' },
+                { icon: Timer, label: 'Focus', color: 'text-accent' },
+                { icon: BookOpen, label: 'Réflexion', color: 'text-accent' },
                 { icon: Sparkles, label: 'Coach IA', color: 'text-primary' },
-                { icon: TrendingUp, label: 'Progression', color: 'text-kin-coral' },
+                { icon: TrendingUp, label: 'Progression', color: 'text-destructive' },
               ].map((step, i) => (
                 <div key={step.label} className="flex items-center">
                   {i > 0 && (
@@ -616,7 +616,7 @@ export function Landing() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-14 items-center">
           {/* Apparition séquentielle : message → détails → action. */}
           <Reveal>
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-kin-blue/15 text-kin-blue text-xs font-semibold mb-4">
+                          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent/15 text-accent text-xs font-semibold mb-4">
               <Sunrise className="w-3 h-3" /> Une journée avec Kininaru
             </span>
           </Reveal>
@@ -645,8 +645,8 @@ export function Landing() {
                 'Bilan du soir + préparation du lendemain',
               ].map((item) => (
                 <li key={item} className="flex items-start gap-3 text-sm text-foreground/90">
-                  <span className="w-5 h-5 rounded-full bg-kin-blue/20 flex items-center justify-center shrink-0 mt-0.5">
-                    <Check className="w-3 h-3 text-kin-blue" strokeWidth={3} />
+                  <span className="w-5 h-5 rounded-full bg-accent/20 flex items-center justify-center shrink-0 mt-0.5">
+                    <Check className="w-3 h-3 text-accent" strokeWidth={3} />
                   </span>
                   {item}
                 </li>
@@ -662,7 +662,7 @@ export function Landing() {
 
           <Reveal delay={0.1}>
             <div className="relative mx-auto max-w-md w-full">
-              <div className="absolute -inset-8 rounded-[40px] bg-gradient-to-br from-kin-blue/15 via-kin-sage/10 to-transparent blur-2xl" />
+              <div className="absolute -inset-8 rounded-[40px] bg-gradient-to-br from-accent/15 via-accent/10 to-transparent blur-2xl" />
               <div className="relative rounded-3xl border border-border bg-card shadow-kin-hover p-6 sm:p-7">
                 <p className="font-serif font-bold text-foreground mb-6">Une journée type</p>
                 <div className="space-y-1">
@@ -672,28 +672,28 @@ export function Landing() {
                       icon: Sunrise,
                       title: 'Le Coach prépare la journée',
                       text: 'Brief du matin : vos priorités, vos événements, votre première action.',
-                      color: 'bg-kin-yellow/25 text-kin-coral',
+                      color: 'bg-warning/25 text-warning',
                     },
                     {
                       time: '10:30',
                       icon: BellRing,
                       title: 'Coach → prochaine action',
                       text: '« Votre prochaine action est prête — 25 minutes de focus suffisent. »',
-                      color: 'bg-kin-coral/15 text-kin-coral',
+                      color: 'bg-destructive/15 text-destructive',
                     },
                     {
                       time: '14:00',
                       icon: Timer,
                       title: 'Session Focus',
                       text: 'La tâche se pré-remplit dans Focus. Vous lancez, le coach vous laisse travailler.',
-                      color: 'bg-kin-blue/15 text-kin-blue',
+                      color: 'bg-accent/15 text-accent',
                     },
                     {
                       time: '18:00',
                       icon: TrendingUp,
                       title: 'Progression',
                       text: 'Tâches terminées, habitudes cochées, minutes de focus — sans culpabiliser.',
-                      color: 'bg-kin-sage/20 text-kin-sage',
+                      color: 'bg-success/20 text-success',
                     },
                     {
                       time: '21:00',
@@ -744,7 +744,7 @@ export function Landing() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-2 gap-14 items-center">
           <Reveal>
             <div className="relative mx-auto max-w-md w-full order-2 lg:order-1">
-              <div className="absolute -inset-8 rounded-[40px] bg-gradient-to-br from-kin-coral/15 via-kin-rose/10 to-transparent blur-2xl" />
+              <div className="absolute -inset-8 rounded-[40px] bg-gradient-to-br from-accent/15 via-accent/10 to-transparent blur-2xl" />
               <div className="relative rounded-3xl border border-border bg-card shadow-kin-hover p-6 space-y-4">
                 <div className="flex items-center gap-3">
                   <Users className="w-5 h-5 text-primary" />
@@ -754,15 +754,15 @@ export function Landing() {
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
-                  {['#F6B7D2', '#CDE9D2', '#BFDFFF', '#FFF1B6'].map((c, i) => (
+                  {['var(--accent)', 'var(--accent)', 'var(--accent)', 'var(--accent)'].map((c, i) => (
                     <span key={i} className="w-9 h-9 rounded-full border-2 border-card -ml-2 first:ml-0 shadow-kin" style={{ backgroundColor: c }} />
                   ))}
                   <span className="text-xs text-muted-foreground ml-1">Tous synchronisés</span>
                 </div>
                 <div className="space-y-2">
                   {[
-                    { t: 'Dîner de famille', when: 'ce soir · 19 h 00', c: '#CDE9D2' },
-                    { t: 'Sortie vélo samedi', when: 'sam. · 10 h 00', c: '#BFDFFF' },
+                    { t: 'Dîner de famille', when: 'ce soir · 19 h 00', c: 'var(--accent)' },
+                    { t: 'Sortie vélo samedi', when: 'sam. · 10 h 00', c: 'var(--accent)' },
                   ].map((e) => (
                     <div key={e.t} className="flex items-center gap-3 px-3 py-2.5 rounded-xl bg-muted/60 border border-border/60">
                       <span className="w-1 h-8 rounded-full shrink-0" style={{ backgroundColor: e.c }} />
@@ -802,8 +802,8 @@ export function Landing() {
                   'Notifications quand un membre rejoint ou participe',
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3 text-sm text-foreground/90">
-                    <span className="w-5 h-5 rounded-full bg-kin-coral/20 flex items-center justify-center shrink-0 mt-0.5">
-                      <Users className="w-3 h-3 text-kin-rose-dark" />
+                    <span className="w-5 h-5 rounded-full bg-accent/20 flex items-center justify-center shrink-0 mt-0.5">
+                      <Users className="w-3 h-3 text-accent" />
                     </span>
                     {item}
                   </li>
@@ -850,13 +850,13 @@ export function Landing() {
           </Reveal>
 
           <div className="grid grid-cols-3 gap-3">
-            <ProgressStat icon={CheckSquare} value={128} label="Tâches terminées" chip="bg-kin-coral/15 text-kin-coral" delay={0.2} />
-            <ProgressStat icon={Timer} value={84} suffix=" h" label="Heures de focus" chip="bg-kin-blue/15 text-kin-blue" delay={0.28} />
-            <ProgressStat icon={Repeat2} value={37} label="Habitudes tenues" chip="bg-kin-sage/20 text-kin-sage" delay={0.36} />
+            <ProgressStat icon={CheckSquare} value={128} label="Tâches terminées" chip="bg-destructive/15 text-destructive" delay={0.2} />
+            <ProgressStat icon={Timer} value={84} suffix=" h" label="Heures de focus" chip="bg-accent/15 text-accent" delay={0.28} />
+            <ProgressStat icon={Repeat2} value={37} label="Habitudes tenues" chip="bg-success/20 text-success" delay={0.36} />
           </div>
 
           <div className="grid grid-cols-2 gap-3 mt-3">
-            <ProgressStat icon={TrendingUp} value={12} suffix=" j" label="Jours de progression" chip="bg-warm/15 text-warm" delay={0.44} />
+            <ProgressStat icon={TrendingUp} value={12} suffix=" j" label="Jours de progression" chip="bg-accent/15 text-accent" delay={0.44} />
             <motion.div
               initial={{ opacity: 0, y: 22 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -884,16 +884,16 @@ export function Landing() {
 
           <Reveal delay={0.1}>
             <div className="relative mx-auto max-w-md w-full">
-              <div className="absolute -inset-8 rounded-[40px] bg-gradient-to-br from-kin-sage/20 via-kin-blue/10 to-transparent blur-2xl" />
+                              <div className="absolute -inset-8 rounded-[40px] bg-gradient-to-br from-accent/20 via-accent/10 to-transparent blur-2xl" />
               <div className="relative rounded-3xl border border-border bg-card shadow-kin-hover p-6">
                 <div className="flex items-center justify-between mb-6">
                   <p className="font-serif font-bold text-foreground">Votre semaine</p>
-                  <span className="text-xs px-2.5 py-1 rounded-full bg-kin-sage/25 text-foreground font-medium">En hausse</span>
+                  <span className="text-xs px-2.5 py-1 rounded-full bg-success/25 text-foreground font-medium">En hausse</span>
                 </div>
                 {[
                   { label: 'Tâches terminées', pct: 85, c: '#9BC7A4' },
-                  { label: 'Habitudes tenues', pct: 65, c: '#B9A7FF' },
-                  { label: 'Heures de focus', pct: 72, c: '#8FC1EF' },
+                  { label: 'Habitudes tenues', pct: 65, c: 'var(--accent)' },
+                  { label: 'Heures de focus', pct: 72, c: 'var(--accent)' },
                 ].map((bar) => (
                   <div key={bar.label} className="mb-5 last:mb-0">
                     <div className="flex items-center justify-between mb-1.5">
@@ -955,12 +955,12 @@ export function Landing() {
             className="absolute -top-10 right-[4%] hidden sm:block"
           >
             <svg width="104" height="104" viewBox="0 0 104 104" fill="none">
-              <circle cx="52" cy="52" r="48" stroke="var(--kt-cool)" strokeWidth="2" opacity="0.16" />
-              <circle cx="52" cy="52" r="34" stroke="var(--kt-cool)" strokeWidth="2" opacity="0.12" />
-              <circle cx="52" cy="52" r="10" fill="var(--kt-cool)" opacity="0.14" />
+              <circle cx="52" cy="52" r="48" stroke="var(--accent)" strokeWidth="2" opacity="0.14" />
+              <circle cx="52" cy="52" r="34" stroke="var(--accent)" strokeWidth="2" opacity="0.1" />
+              <circle cx="52" cy="52" r="10" fill="var(--accent)" opacity="0.12" />
             </svg>
           </motion.div>
-          {/* Vague sinueuse — milieu gauche (cyan) */}
+          {/* Vague sinueuse — milieu gauche (accent) */}
           <motion.div
             animate={{ y: [0, 6, 0] }}
             transition={{ duration: 20, repeat: Infinity, ease: 'easeInOut' }}
@@ -969,34 +969,34 @@ export function Landing() {
             <svg width="140" height="26" viewBox="0 0 140 26" fill="none">
               <path
                 d="M2 21 C 18 4, 34 4, 50 15 C 66 26, 82 26, 98 15 C 114 4, 128 5, 138 8"
-                stroke="var(--kt-brand)"
+                stroke="var(--accent)"
                 strokeWidth="2.5"
                 strokeLinecap="round"
-                opacity="0.28"
+                opacity="0.22"
               />
             </svg>
           </motion.div>
-          {/* Triangle — coin bas gauche (orange) */}
+          {/* Triangle — coin bas gauche (accent) */}
           <motion.div
             animate={{ y: [0, -6, 0], rotate: [0, 6, 0] }}
             transition={{ duration: 17, repeat: Infinity, ease: 'easeInOut' }}
             className="absolute bottom-10 left-[7%] hidden sm:block"
           >
             <svg width="56" height="48" viewBox="0 0 56 48" fill="none">
-              <path d="M28 3 L54 45 H2 Z" fill="var(--kt-warm)" opacity="0.18" />
+              <path d="M28 3 L54 45 H2 Z" fill="var(--accent)" opacity="0.16" />
             </svg>
           </motion.div>
-          {/* Demi-cercle — coin bas droit (terracotta) */}
+          {/* Demi-cercle — coin bas droit (accent) */}
           <motion.div
             animate={{ y: [0, 5, 0] }}
             transition={{ duration: 19, repeat: Infinity, ease: 'easeInOut' }}
             className="absolute bottom-12 right-[10%] hidden lg:block"
           >
             <svg width="64" height="34" viewBox="0 0 64 34" fill="none">
-              <path d="M0 34 A32 32 0 0 1 64 34 Z" fill="var(--kt-complement)" opacity="0.16" />
+              <path d="M0 34 A32 32 0 0 1 64 34 Z" fill="var(--accent)" opacity="0.14" />
             </svg>
           </motion.div>
-          {/* Motif de points — bas centre gauche (cyan) */}
+          {/* Motif de points — bas centre gauche (accent) */}
           <motion.div
             animate={{ y: [0, -4, 0] }}
             transition={{ duration: 22, repeat: Infinity, ease: 'easeInOut' }}
@@ -1005,19 +1005,19 @@ export function Landing() {
             <div
               className="w-20 h-14"
               style={{
-                backgroundImage: 'radial-gradient(var(--kt-brand) 1.4px, transparent 2px)',
+                backgroundImage: 'radial-gradient(var(--accent) 1.4px, transparent 2px)',
                 backgroundSize: '14px 14px',
-                opacity: 0.22,
+                opacity: 0.18,
               }}
             />
           </motion.div>
-          {/* Carré pivoté — centre droit (marine) */}
+          {/* Carré pivoté — centre droit (accent) */}
           <motion.div
             animate={{ y: [0, 4, 0], rotate: [12, 18, 12] }}
             transition={{ duration: 21, repeat: Infinity, ease: 'easeInOut' }}
             className="absolute top-1/2 right-[22%] hidden xl:block"
           >
-            <div className="w-8 h-8 rounded-md border-2 rotate-12" style={{ borderColor: 'var(--kt-cool)', opacity: 0.2 }} />
+            <div className="w-8 h-8 rounded-md border-2 rotate-12" style={{ borderColor: 'var(--accent)', opacity: 0.16 }} />
           </motion.div>
         </div>
 
