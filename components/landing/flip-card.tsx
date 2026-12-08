@@ -162,7 +162,7 @@ export function FlipCard({
           <div className="mt-6 border-t border-border pt-5">
             <Link
               href={ctaHref}
-              className="inline-flex w-full items-center justify-center gap-1.5 h-10 px-4 rounded-lg bg-primary text-primary-foreground text-sm font-medium shadow-kin hover:bg-kin-rose-dark hover:scale-[1.02] hover:shadow-kin-hover transition-all duration-[250ms]"
+              className="inline-flex w-full items-center justify-center gap-1.5 h-10 px-4 rounded-lg bg-primary text-primary-foreground text-sm font-medium shadow-kin hover:bg-accent hover:scale-[1.02] hover:shadow-kin-hover transition-all duration-[250ms]"
             >
               {ctaLabel}
               <ArrowRight

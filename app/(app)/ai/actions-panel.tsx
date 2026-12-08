@@ -688,7 +688,7 @@ export function ActionsPanel({ actions, onDismiss, onEdit }: Props) {
               <div
                 className={cn(
                   'flex items-center gap-2 mt-3 pl-0 sm:pl-11 text-sm',
-                  status === 'done' ? 'text-kin-rose-dark' : 'text-destructive'
+                  status === 'done' ? 'text-accent' : 'text-destructive'
                 )}
               >
                 {status === 'done' ? <Check className="w-4 h-4 shrink-0" /> : <AlertCircle className="w-4 h-4 shrink-0" />}

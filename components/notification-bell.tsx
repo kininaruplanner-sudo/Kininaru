@@ -31,10 +31,10 @@ const TYPE_ICONS = {
 
 const TYPE_COLORS: Record<Notification['type'], string> = {
   info: 'bg-primary/10 text-primary',
-  family: 'bg-kin-violet/15 text-kin-violet',
-  task: 'bg-kin-blue/15 text-kin-blue',
-  habit: 'bg-kin-rose/20 text-kin-rose-dark',
-  achievement: 'bg-kin-yellow/20 text-kin-coral',
+  family: 'bg-accent/15 text-accent',
+  task: 'bg-accent/15 text-accent',
+  habit: 'bg-accent/20 text-accent',
+  achievement: 'bg-warning/20 text-warning',
 }
 
 export function NotificationBell() {
@@ -98,7 +98,7 @@ export function NotificationBell() {
       >
         <Bell className="w-4 h-4 shrink-0" />
         {unread > 0 && (
-          <span className="absolute top-1.5 right-1.5 min-w-4 h-4 px-1 rounded-full bg-kin-rose-dark text-white text-[10px] font-bold flex items-center justify-center">
+          <span className="absolute top-1.5 right-1.5 min-w-4 h-4 px-1 rounded-full bg-accent text-accent-ink text-[10px] font-bold flex items-center justify-center">
             {unread > 9 ? '9+' : unread}
           </span>
         )}
@@ -165,7 +165,7 @@ export function NotificationBell() {
                         </div>
                         <div className="flex-1 min-w-0">
                           <p className="text-sm font-medium text-foreground truncate">
-                            {!n.read && <span className="inline-block w-1.5 h-1.5 rounded-full bg-kin-rose-dark mr-1.5 align-middle" />}
+                            {!n.read && <span className="inline-block w-1.5 h-1.5 rounded-full bg-accent mr-1.5 align-middle" />}
                             {n.title}
                           </p>
                           {n.body && <p className="text-xs text-muted-foreground mt-0.5 line-clamp-2">{n.body}</p>}
